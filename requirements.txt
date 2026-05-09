@@ -1,0 +1,32 @@
+# CSC (Controlled Semantic Conflict) Research Environment
+# For 96GB GPU setup with Llama-3-8B (4-bit) + PatchTST backbone
+
+# Core dependencies
+torch==2.1.2
+torchvision==0.16.2
+torchaudio==0.16.2
+
+# LLM and transformers
+transformers==4.36.2
+peft==0.7.1  # For LoRA (if needed)
+bitsandbytes==0.41.2  # 4-bit quantization
+
+# Time series and ML
+timm==0.9.10  # For pretrained models
+numpy==1.24.3
+scipy==1.11.4
+
+# Utilities
+tqdm==4.66.1
+tensorboard==2.15.1
+wandb==0.16.1  # Weights & Biases for experiment tracking
+
+# Optional: Jupyter notebooks
+jupyter==1.0.0
+notebook==7.0.6
+ipywidgets==8.1.1
+
+# Development
+black==23.12.1  # Code formatting
+ruff==0.1.11   # Linting
+mypy==1.7.1    # Type checking
